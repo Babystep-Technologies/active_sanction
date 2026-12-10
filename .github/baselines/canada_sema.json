@@ -1,29 +1,29 @@
 {
   "source": "canada_sema",
-  "captured_at": "2026-10-03T02:05:43Z",
+  "captured_at": "2026-12-10T11:22:15Z",
   "tolerances": {
     "record_count": 0.05,
     "remarks_coverage": 0.02
   },
   "profile": {
     "source": "canada_sema",
-    "record_count": 5707,
-    "checksum": "sha256:d45313b6b8fb380f48a4157c22efa9494db9b97e8ee28eb116a3134e0f6bd69f",
+    "record_count": 5823,
+    "checksum": "sha256:69cced35c3d9f98c535b3be3e3587a8f6ab068a1fb2785b7dd2012b6278fa201",
     "cohorts": {
-      "individual": 3521,
-      "organization": 1450,
-      "vessel": 736,
+      "individual": 3552,
+      "organization": 1540,
+      "vessel": 731,
       "aircraft": 0,
-      "all": 5707
+      "all": 5823
     },
     "fill": {
       "names": 1.0,
-      "aliases": 0.5609,
+      "aliases": 0.5655,
       "addresses": 0.0,
-      "identifiers": 0.129,
+      "identifiers": 0.1255,
       "programs": 1.0,
       "remarks": 1.0,
-      "dates_of_birth": 0.5317,
+      "dates_of_birth": 0.5315,
       "nationalities": 0.0
     },
     "warnings": {
