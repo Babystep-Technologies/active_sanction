@@ -1,30 +1,30 @@
 {
   "source": "uk_sanctions_list",
-  "captured_at": "2026-10-03T02:05:43Z",
+  "captured_at": "2026-12-10T11:22:15Z",
   "tolerances": {
     "record_count": 0.05,
     "remarks_coverage": 0.02
   },
   "profile": {
     "source": "uk_sanctions_list",
-    "record_count": 6370,
-    "checksum": "sha256:d37dd7e5a20b6d9ed1958a002127418a7fed5ec798af90b1e8bc5c60d8cf07a1",
+    "record_count": 6475,
+    "checksum": "sha256:783940a61de48f55a6f3276fff674824cae5251bcb3d464cf725598aad33d627",
     "cohorts": {
-      "individual": 4054,
-      "organization": 1645,
-      "vessel": 671,
+      "individual": 4080,
+      "organization": 1701,
+      "vessel": 694,
       "aircraft": 0,
-      "all": 6370
+      "all": 6475
     },
     "fill": {
       "names": 1.0,
-      "aliases": 0.7325,
-      "addresses": 0.5253,
-      "identifiers": 0.3301,
+      "aliases": 0.7334,
+      "addresses": 0.5277,
+      "identifiers": 0.3373,
       "programs": 1.0,
       "remarks": 1.0,
-      "dates_of_birth": 0.8293,
-      "nationalities": 0.7237
+      "dates_of_birth": 0.825,
+      "nationalities": 0.7228
     },
     "warnings": {},
     "orphans": null,
